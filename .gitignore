@@ -1,0 +1,24 @@
+---
+
+### 2. The Standard `.gitignore`
+Create a file named `.gitignore` in the same directory to ensure your repository remains clean:
+
+```plaintext
+# Python byte-code and caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+*.env
+
+# Local logs and databases
+*.log
+*.sqlite
+.DS_Store
+
+# IDE configurations
+.vscode/
+.idea/
